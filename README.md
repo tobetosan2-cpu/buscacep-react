@@ -5,35 +5,41 @@
 </p>
 
 <p align="center">
-  Projeto desenvolvido em React utilizando a API pública ViaCEP.
+  Aplicação desenvolvida com React + Vite utilizando a API pública ViaCEP.
 </p>
 
 ---
 
 ## 🖥️ Sobre o projeto
 
-O **BuscaCEP** é uma aplicação web desenvolvida em React que permite consultar endereços através de um CEP.
+O **BuscaCEP** é uma aplicação web desenvolvida para praticar conceitos de desenvolvimento Frontend utilizando **React e JavaScript**.
 
-A aplicação consome dados reais da **API ViaCEP** e apresenta as informações de forma organizada em cards, incluindo:
+A aplicação realiza consultas de endereços a partir de CEPs utilizando dados da **API ViaCEP**, apresentando as informações de maneira organizada e intuitiva.
 
-- 📮 CEP
-- 🏠 Logradouro
-- 📍 Bairro
-- 🏙️ Cidade
-- 🗺️ Estado
-- 🇧🇷 Imagem relacionada ao estado
-
-O projeto também possui recursos de busca, filtro e controle da quantidade de cards exibidos.
+O projeto foi desenvolvido com foco em **consumo de API, manipulação de dados, componentização e interação com o usuário**.
 
 ---
 
 ## ✨ Funcionalidades
 
-### 🔎 Consulta de CEP
+- 🔎 Consulta de endereço através do CEP
+- 🌐 Consumo da API ViaCEP
+- 📮 Exibição do CEP
+- 🏠 Exibição do logradouro
+- 📍 Exibição do bairro
+- 🏙️ Exibição da cidade
+- 🗺️ Exibição do estado
+- 🇧🇷 Exibição de informações relacionadas à UF
+- 🔍 Recursos de busca e filtragem
+- 📋 Organização dos resultados em cards
+- 📱 Interface responsiva
+- ⚠️ Tratamento de consultas inválidas
 
-Digite um CEP e consulte seus dados diretamente na API ViaCEP.
+---
 
-A aplicação aceita CEP:
+## 🔎 Exemplo de consulta
+
+O usuário pode informar um CEP como:
 
 ```text
 01001000

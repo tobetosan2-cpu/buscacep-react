@@ -1,12 +1,12 @@
 # 📍 BuscaCEP
 
-<p align="center">
-  <strong>Aplicação web para consulta de endereços através de CEP.</strong>
-</p>
+\<p align="center">
+&#x20; \<strong>Aplicação web para consulta de endereços através de CEP.\</strong>
+\</p>
 
-<p align="center">
-  Desenvolvida com React + Vite e integração com a API pública ViaCEP.
-</p>
+\<p align="center">
+&#x20; Desenvolvida com React + Vite e integração com a API pública ViaCEP.
+\</p>
 
 ---
 
@@ -51,23 +51,23 @@ A aplicação realiza a consulta e apresenta os dados correspondentes ao endere�
 
 ## 🛠️ Tecnologias utilizadas
 
-<p>
+\<p>
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-</p>
+
+
+
+
+
+
+
+\</p>
 
 ---
 
@@ -180,12 +180,18 @@ Além do desenvolvimento da interface, o projeto trabalha com **consulta, recebi
 
 🎓 Estudante de **Análise e Desenvolvimento de Sistemas (ADS)**
 
-💻 Desenvolvimento  
-📊 Dados  
+💻 Desenvolvimento
+📊 Dados
 ⚙️ Automação
 
-**GitHub:**  
-https://github.com/tobetosan2
+**GitHub:**
+[https://github.com/tobetosan2](https://github.com/tobetosan2)
+
+---
+
+## 🐍 Contribuições no GitHub
+
+\<p align="center">   \<img src="[https://raw.githubusercontent.com/tobetosan2/tobetosan2/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/tobetosan2/tobetosan2/output/github-contribution-grid-snake.svg)" alt="Animação da cobrinha percorrendo as contribuições do GitHub" /> \</p>
 
 ---
 

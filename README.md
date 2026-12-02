@@ -189,12 +189,6 @@ Além do desenvolvimento da interface, o projeto trabalha com **consulta, recebi
 
 ---
 
-## 🐍 Contribuições no GitHub
-
-\<p align="center">   \<img src="[https://raw.githubusercontent.com/tobetosan2/tobetosan2/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/tobetosan2/tobetosan2/output/github-contribution-grid-snake.svg)" alt="Animação da cobrinha percorrendo as contribuições do GitHub" /> \</p>
-
----
-
 ## 📈 Em evolução
 
 Este projeto faz parte do meu portfólio profissional e poderá receber novas funcionalidades e melhorias conforme avanço nos estudos e no desenvolvimento de novas habilidades.
